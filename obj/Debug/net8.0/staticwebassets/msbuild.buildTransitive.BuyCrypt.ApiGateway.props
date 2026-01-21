@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\BuyCrypt.ApiGateway.props" />
+</Project>

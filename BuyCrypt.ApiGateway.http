@@ -1,0 +1,6 @@
+@BuyCrypt.ApiGateway_HostAddress = http://localhost:5265
+
+GET {{BuyCrypt.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
